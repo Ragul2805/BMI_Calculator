@@ -622,9 +622,12 @@ ReactDOM.createRoot(document.getElementById("root")).render(
 );
 ```
 ## OUTPUT
-![alt text](<Screenshot 2026-12-07 100410.png>)
-![alt text](<Screenshot 2026-12-07 100428.png>)
-![alt text](<Screenshot 2026-12-07 100443.png>)
+
+![Output 1](./screenshots/output-1.png)
+
+![Output 2](./screenshots/output-2.png)
+
+![Output 3](./screenshots/output-3.png)
 
 
 
