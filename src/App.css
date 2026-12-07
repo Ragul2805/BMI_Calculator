@@ -1,0 +1,262 @@
+
+/* General Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #17152D, #252044, #172B46);
+  color: #FFFFFF;
+}
+
+/* Page Layout */
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+/* Main Cards */
+.home-card,
+.calculator-card,
+.result-card {
+  width: 100%;
+  max-width: 470px;
+  background: #292547;
+  padding: 38px;
+  border-radius: 20px;
+  border: 1px solid #49436E;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+/* Headings */
+h1 {
+  color: #FFFFFF;
+  font-size: 29px;
+  font-weight: 800;
+  margin: 12px 0;
+}
+
+.subtitle {
+  color: #C4BDE8;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+/* Icon */
+.icon-circle {
+  width: 65px;
+  height: 65px;
+  background: #42376F;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 29px;
+  margin: 0 auto 18px;
+}
+
+/* Information Box */
+.info-box {
+  background: #211E3C;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.info-box h3 {
+  color: #FFFFFF;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.info-box p {
+  color: #C4BDE8;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Buttons */
+.primary-btn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  background: #8B5CF6;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+  background: #7042D8;
+  transform: translateY(-2px);
+}
+
+/* Navigation */
+.back-link {
+  display: block;
+  text-align: left;
+  color: #A78BFA;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.home-link {
+  display: block;
+  margin-top: 18px;
+  color: #C4BDE8;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.home-link:hover,
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* Form */
+.form-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #E5E0FF;
+  margin-bottom: 9px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #514A78;
+  border-radius: 9px;
+  font-size: 15px;
+  outline: none;
+  background: #211E3C;
+  color: #FFFFFF;
+  transition: 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #A78BFA;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+}
+
+.form-group input::placeholder {
+  color: #A49BBF;
+}
+
+/* Error Message */
+.error-message {
+  color: #FCA5A5;
+  font-size: 13px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+/* BMI Result */
+.bmi-value {
+  font-size: 65px;
+  font-weight: 800;
+  color: #A78BFA;
+  margin: 20px 0 8px;
+}
+
+.category {
+  display: inline-block;
+  padding: 9px 22px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.underweight {
+  background: #164E63;
+  color: #BAE6FD;
+}
+
+.normal {
+  background: #14532D;
+  color: #BBF7D0;
+}
+
+.overweight {
+  background: #713F12;
+  color: #FDE68A;
+}
+
+.obese {
+  background: #7F1D1D;
+  color: #FECACA;
+}
+
+/* Height and Weight Details */
+.details {
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+  padding: 18px 10px;
+  background: #211E3C;
+  border-radius: 12px;
+  margin-bottom: 22px;
+}
+
+.details div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.details span {
+  color: #B5ACD1;
+  font-size: 13px;
+}
+
+.details strong {
+  color: #FFFFFF;
+  font-size: 16px;
+}
+
+/* Footer Text */
+.small-text {
+  color: #A49BBF;
+  font-size: 12px;
+  margin-top: 22px;
+  line-height: 1.6;
+}
+
+/* Mobile Responsive */
+@media (max-width: 500px) {
+  .home-card,
+  .calculator-card,
+  .result-card {
+    padding: 25px 20px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  .bmi-value {
+    font-size: 55px;
+  }
+}
